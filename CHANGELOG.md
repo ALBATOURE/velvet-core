@@ -6,3 +6,4 @@
 - 2025-07-30: add security notes
 - 2025-07-30: add batch mint support
 - 2025-08-08: improve error handling in deploy script
+- 2025-08-08: add initial project scaffold
