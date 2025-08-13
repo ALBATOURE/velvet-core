@@ -8,3 +8,4 @@
 - 2025-08-08: improve error handling in deploy script
 - 2025-08-08: add initial project scaffold
 - 2025-08-10: document deployment steps
+- 2025-08-13: add metadata generation script
