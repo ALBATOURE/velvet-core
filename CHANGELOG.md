@@ -9,3 +9,4 @@
 - 2025-08-08: add initial project scaffold
 - 2025-08-10: document deployment steps
 - 2025-08-13: add metadata generation script
+- 2025-08-14: add tests for the allowlist
