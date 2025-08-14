@@ -11,3 +11,4 @@
 - 2025-08-13: add metadata generation script
 - 2025-08-14: add tests for the allowlist
 - 2025-08-14: style landing page
+- 2025-08-14: tweak gas limits in config
